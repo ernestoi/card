@@ -1,0 +1,142 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html{
+    font-family: 'poppins';
+    background-color: rgb(13, 26, 45);
+    font-size: 62.5%;
+}
+h1{
+    color:#fff;
+    text-align: center;
+}
+.global-container{
+    max-width: 100vw;
+}
+.cards-container{
+    
+    max-width: 1200px;
+    max-height: 1200px;
+    margin: 0 auto;
+    display: flex;
+    margin-top: 15rem;
+    justify-content: center;
+    
+}
+.cards-container .card{
+    width: 31rem;
+    font-size: 2rem;
+    background-color: rgb(21, 39, 63);
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 10px 10px 25px rgb(12, 23, 42);
+}
+.cards-container .card .img-content{
+    width: 100%;
+    overflow: hidden;
+    background-color: #0096a7;
+    border-radius: .5rem;
+    position: relative;
+    cursor: pointer;
+}
+.cards-container .card .img-content img{
+    width: 100%;
+    display: block;
+    
+}
+
+.cards-container .card .img-content .see-icon{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.cards-container .card .img-content .see-icon::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(12, 197, 204, 0.5);
+    opacity: 0;
+    transition: 0.3s ease;
+}
+.cards-container .card .img-content .see-icon .fa-eye{
+    position: relative;
+    color: rgb(253, 255, 253);
+    font-size: 5rem;
+    opacity: 0;
+    transition: 0.3s ease;
+}
+.cards-container .card .img-content:hover .see-icon::before{
+    opacity: 1;
+}
+.cards-container .card .img-content:hover .fa-eye{
+    opacity: 1;
+}
+
+.card .info-content{
+    width: 100%;
+    border-bottom: 1px solid #21334b;
+    padding: 1rem 0;
+    
+}
+.info-content h3{
+    font-size: 1.7rem;
+    font-weight: 600;
+    color: #fff;
+}
+.info-content p{
+    margin: 1rem 0;
+    font-size: 1.5rem;
+    color: #6a82a2;
+}
+.date-content{
+    font-size: 1.5rem;
+    display: flex;
+    padding-bottom: 1rem;
+    justify-content: space-between;
+}
+.date-content .crypto > span{
+    color: #0cc5cc;
+    font-weight: 600;
+}
+.date-content .day > span{
+    color: #8caad6;
+    
+}
+.card .user-content{
+    width: 100%;
+    margin: 2rem 0 1rem 0;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.card .user-content img{
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    border: 1px solid #fff;
+}
+.card .user-content .autor{
+    
+    font-size: 1.5rem;
+    color: #6a82a2;
+}
+.card .user-content .name{
+    color: #fff;
+}
+/*
+RESPONSIVE
+*/
+@media (max-width: 480px){
+    .card{
+        padding: 1.5rem;
+    }
+    .fa-eye{
+        font-size: 1.5rem;
+    }
+}
